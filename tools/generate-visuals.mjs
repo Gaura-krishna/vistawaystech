@@ -1,8 +1,9 @@
 // Generates the on-brand illustration set in /public/images. Run: node tools/generate-visuals.mjs
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 
 const C = { n950: '#0b1129', n900: '#101838', n800: '#1a2552', n700: '#26336b', line: '#3a4678', mute: '#8e98c4', soft: '#c9d0ee', teal: '#00a8a8', teal2: '#3fd6d6', purple: '#7a3ae6', purple2: '#a883ff', orange: '#f88000', orange2: '#ffb15e', lime: '#b0c010', lime2: '#d3e24a', white: '#ffffff', shadow: '#070c1f' };
 const f = (n) => Number(n.toFixed(1));
+const logoMark = readFileSync(new URL('../public/brand/logo.png', import.meta.url)).toString('base64');
 
 const rect = (x, y, w, h, r = 0, fill = 'none', stroke = '', sw = 2, cls = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}"${stroke ? ` stroke="${stroke}" stroke-width="${sw}"` : ''}${cls ? ` class="${cls}"` : ''}/>`;
 const card = (x, y, w, h, r = 14, fill = C.n800, stroke = C.line) => rect(x + 8, y + 12, w, h, r, C.shadow) + rect(x, y, w, h, r, fill, stroke, 2);
@@ -146,8 +147,8 @@ scenes.about = () => {
   const nodes = cols.map((c, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / 7; return [cx + R * Math.cos(a), cy + R * Math.sin(a), c]; });
   nodes.forEach(([x, y, c]) => { s += path(`M${cx} ${cy}L${f(x)} ${f(y)}`, 'none', c, 3, 'flow'); });
   nodes.forEach(([x, y, c], i) => { s += circle(f(x), f(y), 44, C.n800, c, 4) + circle(f(x), f(y), 16, c, '', 0, 'pulse'); });
-  const petal = (rot, c) => `<ellipse cx="${cx}" cy="${cy - 58}" rx="34" ry="62" fill="${c}" transform="rotate(${rot} ${cx} ${cy})"/>`;
-  s += circle(cx, cy, 96, C.n900, C.line, 3) + petal(-38, C.teal) + petal(-12, C.orange) + petal(14, C.lime) + petal(40, C.purple) + circle(cx, cy + 74, 10, C.teal);
+  s += circle(cx, cy, 96, C.n900, C.line, 3) +
+    `<svg x="${cx - 99.75}" y="${cy - 85.5}" width="199.5" height="171" viewBox="0 0 105 90" overflow="hidden"><image href="data:image/png;base64,${logoMark}" width="300" height="90"/></svg>`;
   return s;
 };
 

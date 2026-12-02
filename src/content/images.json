@@ -10,6 +10,7 @@
   },
   "about-team": {
     "file": "about-team.jpg",
+    "src": "/images/team-business-people-stacking-hands.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "about",
@@ -19,6 +20,7 @@
   },
   "why-partner": {
     "file": "why-partner.jpg",
+    "src": "/images/start-up-project.jpg",
     "ratio": "4 / 5",
     "size": "1000x1250",
     "fallback": "about",
@@ -28,6 +30,7 @@
   },
   "about-office": {
     "file": "about-office.jpg",
+    "src": "/images/team-business-people-stacking-hands.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "about",
@@ -37,6 +40,7 @@
   },
   "careers-team": {
     "file": "careers-team.jpg",
+    "src": "/images/294.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "about",
@@ -46,6 +50,7 @@
   },
   "svc-software-development": {
     "file": "svc-software-development.jpg",
+    "src": "/images/top-view-unrecognizable-hacker-performing-cyberattack-night.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "software",
@@ -55,6 +60,7 @@
   },
   "svc-software-development-why": {
     "file": "svc-software-development-why.jpg",
+    "src": "/images/top-view-unrecognizable-hacker-performing-cyberattack-night.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "software",
@@ -64,6 +70,7 @@
   },
   "svc-staffing-services": {
     "file": "svc-staffing-services.jpg",
+    "src": "/images/guy-shows-document-girl-group-young-freelancers-office-have-conversation-working.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "staffing",
@@ -73,6 +80,7 @@
   },
   "svc-staffing-services-why": {
     "file": "svc-staffing-services-why.jpg",
+    "src": "/images/guy-shows-document-girl-group-young-freelancers-office-have-conversation-working.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "staffing",
@@ -82,6 +90,7 @@
   },
   "svc-cloud-services": {
     "file": "svc-cloud-services.jpg",
+    "src": "/images/woman-scrolling-laptop.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "cloud",
@@ -91,6 +100,7 @@
   },
   "svc-cloud-services-why": {
     "file": "svc-cloud-services-why.jpg",
+    "src": "/images/woman-scrolling-laptop.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "cloud",
@@ -100,6 +110,7 @@
   },
   "svc-embedded-systems": {
     "file": "svc-embedded-systems.jpg",
+    "src": "/images/motherboard-background.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "embedded",
@@ -109,6 +120,7 @@
   },
   "svc-embedded-systems-why": {
     "file": "svc-embedded-systems-why.jpg",
+    "src": "/images/motherboard-background.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "embedded",
@@ -118,6 +130,7 @@
   },
   "svc-banking-financial-solutions": {
     "file": "svc-banking-financial-solutions.jpg",
+    "src": "/images/happy-entrepreneur-online-banking-with-credit-card-mobile-phone-office.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "banking",
@@ -127,6 +140,7 @@
   },
   "svc-banking-financial-solutions-why": {
     "file": "svc-banking-financial-solutions-why.jpg",
+    "src": "/images/happy-entrepreneur-online-banking-with-credit-card-mobile-phone-office.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "banking",
@@ -136,6 +150,7 @@
   },
   "svc-mechanical-engineering-services": {
     "file": "svc-mechanical-engineering-services.jpg",
+    "src": "/images/portrait-male-engineer-working-field-engineers-day-celebration.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "mechanical",
@@ -145,6 +160,7 @@
   },
   "svc-mechanical-engineering-services-why": {
     "file": "svc-mechanical-engineering-services-why.jpg",
+    "src": "/images/portrait-male-engineer-working-field-engineers-day-celebration.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "mechanical",
@@ -154,6 +170,7 @@
   },
   "svc-bpo-services": {
     "file": "svc-bpo-services.jpg",
+    "src": "/images/confident-call-center-operator-talking-with-client.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "bpo",
@@ -163,6 +180,7 @@
   },
   "svc-bpo-services-why": {
     "file": "svc-bpo-services-why.jpg",
+    "src": "/images/confident-call-center-operator-talking-with-client.jpg",
     "ratio": "4 / 3",
     "size": "1200x900",
     "fallback": "bpo",

@@ -19,7 +19,7 @@ export default function Photo({ slot, priority = false, className, style }) {
     // eslint-disable-next-line @next/next/no-img-element
     <img
       ref={ref}
-      src={failed ? `/images/${cfg.fallback}.svg` : `/images/photos/${cfg.file}`}
+      src={failed ? `/images/${cfg.fallback}.svg` : (cfg.src ?? `/images/photos/${cfg.file}`)}
       alt={failed ? `${cfg.label} illustration` : cfg.alt}
       width={Number(cfg.size.split('x')[0])}
       height={Number(cfg.size.split('x')[1])}
